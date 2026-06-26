@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "JucN9vrbhyTNEG7351j6e"
+uri = "file://artifacts/zenvi-web-studio/public/portfolio-gym.png"
+type = "image"
+title = "Elite Fitness Gym Website Mockup"
+
+[[generated]]
+id = "LBsHdUQ1S5m7ZXqvy-Gsy"
+uri = "file://artifacts/zenvi-web-studio/public/portfolio-cafe.png"
+type = "image"
+title = "Urban Brew Cafe Website Mockup"
+
+[[generated]]
+id = "v5326UuCfFCzTdnZDnxt2"
+uri = "file://artifacts/zenvi-web-studio/public/portfolio-fashion.png"
+type = "image"
+title = "Luxe Fashion E-commerce Mockup"
+
+[[generated]]
+id = "jSOLhBIldNqqUfpFko3Gx"
+uri = "file://artifacts/zenvi-web-studio/public/portfolio-realestate.png"
+type = "image"
+title = "Skyline Real Estate Mockup"
+
+[[generated]]
+id = "-8eUcmi826OC4P5LzHPa9"
+uri = "file://artifacts/zenvi-web-studio/public/portfolio-dental.png"
+type = "image"
+title = "Smile Dental Clinic Mockup"
+
+[[generated]]
+id = "jusTPqYOQBrhUzek650tK"
+uri = "file://artifacts/zenvi-web-studio/public/portfolio-saas.png"
+type = "image"
+title = "Nova Tech SaaS Mockup"
