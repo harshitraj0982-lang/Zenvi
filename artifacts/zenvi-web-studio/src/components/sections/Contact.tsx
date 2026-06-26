@@ -82,7 +82,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-display font-semibold text-lg mb-1">Email Us</h4>
-                  <a href="mailto:hello@zenvi.in" className="text-muted-foreground hover:text-primary transition-colors">hello@zenvi.in</a>
+                  <a href="mailto:harshitraj0982@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">harshitraj0982@gmail.com</a>
                 </div>
               </div>
 
@@ -92,8 +92,8 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-display font-semibold text-lg mb-1">WhatsApp</h4>
-                  <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-green-500 transition-colors">
-                    +91 98765 43210
+                  <a href="https://wa.me/919650108616" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-green-500 transition-colors">
+                    +91 96501 08616
                   </a>
                 </div>
               </div>
